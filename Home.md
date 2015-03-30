@@ -7,6 +7,7 @@ Guessed HomeController was the initial controller.  Set a breakpoint & found tha
 The about and contact methods in the HomeController class run when their respective buttons are pressed.
 
 **Adding a controller**
+
 The default route defines what controller, and method will be used if you don't specifically define them.
 The defaults in our example are Home Controller, and index method.
 You can define params either with query strings or by putting them in the location
