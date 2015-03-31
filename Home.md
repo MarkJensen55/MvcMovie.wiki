@@ -11,3 +11,9 @@ The about and contact methods in the HomeController class run when their respect
 The default route defines what controller, and method will be used if you don't specifically define them.
 The defaults in our example are Home Controller, and index method.
 You can define params either with query strings or by putting them in the location
+
+**Adding a View**
+
+A shared view can be used across many pages in a project.  We are using the shared view _Layout.cshtml
+A viewbag is an object that you can toss anything into. 
+An action link maps the parameters to hyper links & passes parms using the location method
