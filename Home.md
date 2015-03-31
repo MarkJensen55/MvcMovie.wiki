@@ -23,3 +23,6 @@ An action link maps the parameters to hyper links & passes parms using the locat
 
 Added a movie class with the expected properties.  The MovieDBContext class will be used to map the instances of movie into rows in a database (YEA - databases are something I'm familiar with!).  Looks like the DBSet class is a collection of rows from the database - much like the collection of students we put into our class list.  The get & set syntax allows other code to change the properties of an instance of this class using the item.property notation.
 
+**Configure DataBase**
+
+The DbContext class uses the connection string in the Web.config file that has the same name as the database name in the class to locate the database.
