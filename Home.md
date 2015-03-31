@@ -26,3 +26,13 @@ Added a movie class with the expected properties.  The MovieDBContext class will
 **Configure DataBase**
 
 The DbContext class uses the connection string in the Web.config file that has the same name as the database name in the class to locate the database.
+
+
+**Scaffolding Controllers**
+
+
+In the moviesController the create function runs ModelState.isvalid which checks the the entries.
+
+the @foreach razor directive loops thru each item in the list
+
+my data is in the mvcmovie/mvcmovie/app_data folder
