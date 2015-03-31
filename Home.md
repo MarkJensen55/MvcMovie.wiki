@@ -17,3 +17,9 @@ You can define params either with query strings or by putting them in the locati
 A shared view can be used across many pages in a project.  We are using the shared view _Layout.cshtml
 A viewbag is an object that you can toss anything into. 
 An action link maps the parameters to hyper links & passes parms using the location method
+
+
+**Adding a Model**
+
+Added a movie class with the expected properties.  The MovieDBContext class will be used to map the instances of movie into rows in a database (YEA - databases are something I'm familiar with!).  Looks like the DBSet class is a collection of rows from the database - much like the collection of students we put into our class list.  The get & set syntax allows other code to change the properties of an instance of this class using the item.property notation.
+
