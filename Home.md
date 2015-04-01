@@ -44,5 +44,10 @@ The browser sends the get verb to load the edit form and sends a post to do the 
 
 Razor directives:
 
-@Html.Action link inserts a tag
-@
+the Html.Action link inserts a link
+
+the html.EditorFor link creates an input field
+
+the Html.LabelFor link displays the field name or heading
+
+the Html.HiddenFor link puts the data to the browser so that it can be returned on the post operation but doesn't display it. 
