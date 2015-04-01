@@ -36,3 +36,13 @@ In the moviesController the create function runs ModelState.isvalid which checks
 the @foreach razor directive loops thru each item in the list
 
 my data is in the mvcmovie/mvcmovie/app_data folder
+
+
+**Understanding Scaffolding Controllers**
+
+The browser sends the get verb to load the edit form and sends a post to do the update
+
+Razor directives:
+
+@Html.Action link inserts a tag
+@
