@@ -51,3 +51,11 @@ the html.EditorFor link creates an input field
 the Html.LabelFor link displays the field name or heading
 
 the Html.HiddenFor link puts the data to the browser so that it can be returned on the post operation but doesn't display it. 
+
+**Adding Search**
+
+The search function uses a get request because we aren't changing anything in the database.
+
+The controller filters the results by using a query to select specific items from the database.
+
+the controller doesn't filter the results if the search string parameter or genre parameters are blank
