@@ -59,3 +59,11 @@ The search function uses a get request because we aren't changing anything in th
 The controller filters the results by using a query to select specific items from the database.
 
 the controller doesn't filter the results if the search string parameter or genre parameters are blank
+
+**Migrations and Seeding**
+
+The seed method in the configuration class creates initial values in the database.
+
+Adding records each time the seed method runs could result in duplicates.  There could be records in the database when you are updating production systems.
+
+The up and down methods roll migrate your database definition forward and backward.
